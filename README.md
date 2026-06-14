@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Prince  
+# Hey, I'm Prince  
 
 💡 **Building Ethical, Lightweight, and Plug-n-Play AI Systems**
 
@@ -38,4 +38,4 @@ let’s connect and grow together! 🚀
 
 ---
 
-> *"Real intelligence isn’t about domination — it’s about understanding."*
+> *"Real intelligence isn’t about computation. it’s about understanding."*
