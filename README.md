@@ -1,13 +1,13 @@
 # Hey, I'm Prince  
 
-💡 **Building Ethical, Lightweight, and Plug-n-Play AI Systems**
+ **Building Ethical, Lightweight, and Plug-n-Play AI Systems**
 
 I'm an independent developer exploring how AI can be **simple**, **transparent**, and **human-aligned**.  
 Currently building **Artificial Brain** — a modular AI builder focused on **hallucination-resistant**, **ethical**, and **resource-efficient** intelligence.
 
 ---
 
-### 🧠 What I’m Working On
+### What I’m Working On?
 - **Artificial Brain** — an open initiative for modular AI components  
 - **Lightweight Core Models** — designed for low-GPU environments  
 - **Ethical Reasoning Layer** — inspired by grounded cognition and verifiable logic  
@@ -15,12 +15,12 @@ Currently building **Artificial Brain** — a modular AI builder focused on **ha
 
 ---
 
-### ⚙️ Tech Stack
-`Python` • `FastAPI` • `Transformers` • `PyTorch` • `LangChain` • `Electron` • `Flask`  
+### Tech Stack
+`Python` • `PyTorch` • `Transformers` • `Java` • `JavaScript`
 
 ---
 
-### 🌱 Vision
+### Vision
 To make AI that is:
 - **Understandable:** Every decision traceable.  
 - **Accessible:** Works even on modest hardware.  
