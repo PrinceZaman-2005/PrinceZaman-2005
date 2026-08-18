@@ -16,7 +16,7 @@ Currently building **Artificial Brain** — a modular AI builder focused on **ha
 ---
 
 ### Tech Stack
-`Python` • `PyTorch` • `Transformers` • `Java` • `JavaScript`
+`Python` • `PyTorch` • `Transformers` • `JavaScript`
 
 ---
 
