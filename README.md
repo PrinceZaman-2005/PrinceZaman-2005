@@ -5,7 +5,7 @@
 I'm an independent developer exploring how AI can be **simple**, **transparent**, and **human-aligned**.  
 Currently building **Artificial Brain** Organization — a modular AI community focused on **focused**, **ethical**, and **resource-efficient** intelligence.
 
-**Visit [Artificial Brain](https://github.com/Artificial-Brain-ai) for Exclusive Codes, Modules and Implementation**
+**Visit [LiteBrains.AI](https://github.com/LiteBrains-AI) for Exclusive Codes, Modules and Implementation**
 
 ---
 
@@ -37,7 +37,7 @@ If you’re passionate about **AI safety**, **lightweight architectures**, or **
 let’s connect and grow together! 
 
 📩 Reach out: *Contribute via GitHub Issues or Discussions*  
-⭐ Star **[Artificial Brain](https://github.com/Artificial-Brain-ai)** to stay updated!
+⭐ Star **[LiteBrains.AI](https://github.com/LiteBrains-AI)** to stay updated!
 
 ---
 
